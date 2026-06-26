@@ -447,6 +447,7 @@ function StatusPill({ response }: { response: AnalyzeResponse | null }) {
   return (
     <span className={`status ${response.mode}`}>
       <CircleDot size={13} />
+      {response.aiMode === "workers-ai" ? "AI 分镜" : "规则分镜"} ·{" "}
       {response.mode === "demo" ? "演示素材" : response.mode === "mixed" ? "混合素材" : "真实检索"}
     </span>
   );

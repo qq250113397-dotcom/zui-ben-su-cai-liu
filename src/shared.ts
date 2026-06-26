@@ -63,7 +63,7 @@ export const defaultOptions: FlowOptions = {
   granularity: "medium",
   orientation: "portrait",
   mediaType: "auto",
-  sourceMode: "demo",
+  sourceMode: "auto",
   quality: "auto"
 };
 
@@ -258,4 +258,3 @@ function inferShot(index: number) {
   const shots = ["建立场景", "人物动作", "细节补充", "节奏转场", "结果展示"];
   return shots[index % shots.length];
 }
-

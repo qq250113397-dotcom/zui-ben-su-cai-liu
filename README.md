@@ -11,6 +11,7 @@
 - 支持横屏、竖屏、视频优先、图片优先等选项。
 - 没有 API 密钥时使用演示素材模式。
 - 配置 `PEXELS_API_KEY` 或 `PIXABAY_API_KEY` 后可切换真实素材检索。
+- Cloudflare Workers AI 生成分镜和英文素材搜索词，失败时自动回退规则模式。
 - 一键导出 ZIP，包含分镜 JSON、CSV、素材清单和可代理下载的缩略素材。
 
 ## 本地运行
@@ -37,3 +38,10 @@ wrangler secret put PIXABAY_API_KEY
 
 当前版本优先解决“牛哥这样的非技术创作者能不能把一段脚本变成素材包”的主流程。账号、付费、邀请码和激活码系统没有照搬竞品，后续可以按牛哥自己的私域转化链路重新设计。
 
+## 回退
+
+较大改动前会先留稳定回退点。当前回退说明见 [ROLLBACK.md](./ROLLBACK.md)。
+
+## AI agent 方案
+
+当前不引入重型 agent 框架，采用轻量 agent 流程。评估记录见 [docs/AI_AGENT_OPTIONS.md](./docs/AI_AGENT_OPTIONS.md)。

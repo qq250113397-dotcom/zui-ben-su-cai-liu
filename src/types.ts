@@ -41,6 +41,7 @@ export interface Scene {
 
 export interface AnalyzeResponse {
   mode: "demo" | "live" | "mixed";
+  aiMode: "workers-ai" | "rules";
   providerStatus: string[];
   scenes: Scene[];
   stats: {
@@ -50,4 +51,3 @@ export interface AnalyzeResponse {
   };
   notes: string[];
 }
-

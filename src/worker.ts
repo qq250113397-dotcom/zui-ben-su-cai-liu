@@ -1,12 +1,15 @@
 import {
   analyzeScriptLocally,
   defaultOptions,
-  sampleAssetsForQuery
+  sampleAssetsForQuery,
+  splitScript
 } from "./shared";
 import type { AnalyzeResponse, FlowOptions, MediaAsset, Scene } from "./types";
 
 interface Env {
   ASSETS: Fetcher;
+  AI: Ai;
+  AI_MODEL?: string;
   PEXELS_API_KEY?: string;
   PIXABAY_API_KEY?: string;
 }
@@ -37,6 +40,8 @@ export default {
     if (url.pathname === "/api/health") {
       return json({
         ok: true,
+        ai: true,
+        aiModel: env.AI_MODEL ?? DEFAULT_AI_MODEL,
         pexels: Boolean(env.PEXELS_API_KEY),
         pixabay: Boolean(env.PIXABAY_API_KEY)
       });
@@ -68,8 +73,12 @@ async function handleAnalyze(request: Request, env: Env) {
     return json({ error: "请先输入脚本。" }, 400);
   }
 
-  const baseScenes = analyzeScriptLocally(script, options);
-  const providerStatus: string[] = [];
+  const aiScenes = await analyzeScriptWithAI(script, options, env);
+  const aiMode: AnalyzeResponse["aiMode"] = aiScenes.length ? "workers-ai" : "rules";
+  const baseScenes = aiScenes.length ? aiScenes : analyzeScriptLocally(script, options);
+  const providerStatus: string[] = [
+    aiMode === "workers-ai" ? "Cloudflare Workers AI 已接入" : "AI 分镜失败，已回退规则模式"
+  ];
   let liveSceneCount = 0;
 
   const scenes = await Promise.all(
@@ -92,7 +101,9 @@ async function handleAnalyze(request: Request, env: Env) {
 
   if (env.PEXELS_API_KEY) providerStatus.push("Pexels 已接入");
   if (env.PIXABAY_API_KEY) providerStatus.push("Pixabay 已接入");
-  if (!providerStatus.length) providerStatus.push("当前为演示素材模式");
+  if (!env.PEXELS_API_KEY && !env.PIXABAY_API_KEY) {
+    providerStatus.push("未配置 Pexels/Pixabay 密钥，素材使用演示库");
+  }
   const mode: AnalyzeResponse["mode"] =
     liveSceneCount === 0
       ? "demo"
@@ -102,6 +113,7 @@ async function handleAnalyze(request: Request, env: Env) {
 
   const response: AnalyzeResponse = {
     mode,
+    aiMode,
     providerStatus,
     scenes,
     stats: {
@@ -110,13 +122,153 @@ async function handleAnalyze(request: Request, env: Env) {
       assetCount: scenes.reduce((sum, scene) => sum + scene.assets.length, 0)
     },
     notes: [
-      "分镜结果使用规则模式生成，适合先验证脚本结构。",
+      aiMode === "workers-ai"
+        ? "分镜结果由 Cloudflare Workers AI 生成，并保留规则模式回退。"
+        : "分镜结果使用规则模式生成，适合先验证脚本结构。",
       "真实素材检索需要在 Cloudflare Worker 中配置素材站 API 密钥。",
       "ZIP 会包含分镜、素材清单和可下载的素材文件。"
     ]
   };
 
   return json(response);
+}
+
+const DEFAULT_AI_MODEL = "@cf/meta/llama-3.2-3b-instruct";
+
+interface AiSceneDraft {
+  text?: string;
+  summary?: string;
+  keywords?: string[];
+  query?: string;
+  shot?: string;
+  suggestedDuration?: string;
+}
+
+async function analyzeScriptWithAI(
+  script: string,
+  options: FlowOptions,
+  env: Env
+): Promise<Scene[]> {
+  if (!env.AI) return [];
+
+  const sceneLimit = options.granularity === "high" ? 12 : options.granularity === "low" ? 6 : 9;
+  const parts = splitScript(script, options.granularity)
+    .filter((part) => part.trim().length >= 6)
+    .slice(0, sceneLimit);
+  if (!parts.length) return [];
+  const numberedParts = parts.map((part, index) => `${index + 1}. ${part}`).join("\n");
+  const messages = [
+    {
+      role: "system",
+      content:
+        "你是短视频素材搜索助理。只输出 JSON，不要解释。JSON 顶层必须是 {\"scenes\": [...]}。每个 scene 包含 text, summary, keywords, query, shot, suggestedDuration。query 必须是英文素材搜索词，适合 Pexels/Pixabay 搜索。keywords 用中文数组。"
+    },
+    {
+      role: "user",
+      content: [
+        "下面已经按脚本段落切好了分镜，请严格一段对应一个 scene，不要再拆成单字或短词。",
+        `请输出 ${parts.length} 个 scenes，顺序和编号一致。`,
+        `画面比例：${options.orientation}`,
+        "要求：text 保留原段落原文；summary 写成短视频镜头标题；query 写 3-7 个英文词，具体到画面主体、场景和动作；shot 写镜头用途。",
+        "分镜段落：",
+        numberedParts
+      ].join("\n")
+    }
+  ] as Array<{ role: "system" | "user"; content: string }>;
+
+  try {
+    const result = (await env.AI.run(env.AI_MODEL ?? DEFAULT_AI_MODEL, {
+      messages,
+      temperature: 0.2,
+      max_tokens: 1800
+    })) as unknown;
+    const aiText = extractAiText(result);
+    const parsed = parseAiJson(aiText);
+    if (!parsed) {
+      console.warn("Workers AI JSON parse fallback:", aiText.slice(0, 300));
+    }
+    const drafts = Array.isArray(parsed?.scenes) ? parsed.scenes.slice(0, sceneLimit) : [];
+    if (!drafts.length) {
+      console.warn("Workers AI empty scenes fallback:", aiText.slice(0, 500));
+    }
+    return drafts
+      .map((draft: AiSceneDraft, index: number) => normalizeAiScene(draft, index, parts[index]))
+      .filter((scene: Scene | null): scene is Scene => Boolean(scene));
+  } catch (error) {
+    console.warn("Workers AI storyboard fallback:", error);
+    return [];
+  }
+}
+
+function extractAiText(result: unknown): string {
+  if (typeof result === "string") return result;
+  if (!result || typeof result !== "object") return "";
+  const record = result as Record<string, unknown>;
+  if (typeof record.response === "string") return record.response;
+  if (Array.isArray(record.response)) {
+    return record.response
+      .map((part) => {
+        if (typeof part === "string") return part;
+        if (part && typeof part === "object") {
+          const item = part as Record<string, unknown>;
+          return String(item.text ?? item.content ?? item.response ?? "");
+        }
+        return "";
+      })
+      .join("");
+  }
+  if (Array.isArray(record.choices)) {
+    return record.choices
+      .map((choice) => {
+        if (!choice || typeof choice !== "object") return "";
+        const choiceRecord = choice as Record<string, unknown>;
+        const message = choiceRecord.message;
+        if (message && typeof message === "object") {
+          const messageRecord = message as Record<string, unknown>;
+          return String(messageRecord.content ?? "");
+        }
+        return String(choiceRecord.text ?? "");
+      })
+      .join("");
+  }
+  if (typeof record.output_text === "string") return record.output_text;
+  if (typeof record.text === "string") return record.text;
+  return JSON.stringify(record);
+}
+
+function parseAiJson(text: string) {
+  const fenced = text.match(/```(?:json)?\s*([\s\S]*?)```/i)?.[1];
+  const candidate = fenced ?? text;
+  const start = candidate.indexOf("{");
+  const end = candidate.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  try {
+    return JSON.parse(candidate.slice(start, end + 1)) as { scenes?: AiSceneDraft[] };
+  } catch {
+    return null;
+  }
+}
+
+function normalizeAiScene(draft: AiSceneDraft, index: number, fallbackText?: string): Scene | null {
+  const rawText = String(draft.text ?? "").trim();
+  const text = rawText.length >= 6 ? rawText : String(fallbackText ?? "").trim();
+  const summary = String(draft.summary ?? text).trim();
+  const query = String(draft.query ?? "").trim();
+  if (!text || !summary || !query) return null;
+  const keywords = Array.isArray(draft.keywords)
+    ? draft.keywords.map((item) => String(item).trim()).filter(Boolean).slice(0, 5)
+    : [];
+  return {
+    id: index + 1,
+    text,
+    summary: summary.length > 42 ? `${summary.slice(0, 40)}...` : summary,
+    keywords: keywords.length ? keywords : ["画面", "人物", "动作"],
+    query,
+    shot: String(draft.shot ?? "AI 分镜").trim() || "AI 分镜",
+    suggestedDuration: String(draft.suggestedDuration ?? "4-7 秒").trim() || "4-7 秒",
+    assets: [],
+    selectedAssetId: undefined
+  };
 }
 
 async function searchLiveAssets(
