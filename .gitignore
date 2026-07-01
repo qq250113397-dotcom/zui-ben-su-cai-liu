@@ -5,4 +5,8 @@ dist/
 .DS_Store
 output/
 *.log
+out/*.mp4
+video-work/audio/
+video-work/assets/
+video-work/out/
 

@@ -1,0 +1,534 @@
+{
+  "mode": "live",
+  "aiMode": "workers-ai",
+  "providerStatus": [
+    "Cloudflare Workers AI 已接入",
+    "Pexels 已接入"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "text": "目标受众：想搭网站但不会代码的人，开发者核心目的：震撼演示，高转发",
+      "summary": "搭网站不需要会代码",
+      "keywords": [
+        "网站搭建",
+        "代码无需",
+        "开发者"
+      ],
+      "query": "website building,no coding,developers",
+      "shot": "全景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-33315117",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 33315117",
+          "author": "Jakub Zerdzicki",
+          "thumbnailUrl": "https://images.pexels.com/videos/33315117/backend-cloud-computing-code-coding-33315117.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/33315117/14188160_360_640_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/blurred-code-on-computer-monitor-display-33315117/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 9,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-12893579",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 12893579",
+          "author": "Mizuno K",
+          "thumbnailUrl": "https://images.pexels.com/videos/12893579/pexels-photo-12893579.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/12893579/12893579-hd_720_1280_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hands-typing-on-laptop-keyboard-12893579/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-7989667",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7989667",
+          "author": "Mikhail Nilov",
+          "thumbnailUrl": "https://images.pexels.com/videos/7989667/pexels-photo-7989667.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7989667/7989667-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-man-typing-on-the-laptop-7989667/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 14,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-33315117"
+    },
+    {
+      "id": 2,
+      "text": "从0搭一个网站不需要会代码",
+      "summary": "从零搭一个网站",
+      "keywords": [
+        "网站搭建",
+        "从零开始"
+      ],
+      "query": "website building,from scratch",
+      "shot": "中景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-7680121",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7680121",
+          "author": "MART  PRODUCTION",
+          "thumbnailUrl": "https://images.pexels.com/videos/7680121/pexels-photo-7680121.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7680121/7680121-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-person-using-laptop-7680121/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 42,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-12893579",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 12893579",
+          "author": "Mizuno K",
+          "thumbnailUrl": "https://images.pexels.com/videos/12893579/pexels-photo-12893579.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/12893579/12893579-hd_720_1280_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hands-typing-on-laptop-keyboard-12893579/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-17683439",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 17683439",
+          "author": "Ahmed ؜",
+          "thumbnailUrl": "https://images.pexels.com/videos/17683439/pexels-photo-17683439.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/17683439/17683439-hd_720_1280_60fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-woman-sitting-at-a-table-with-a-laptop-17683439/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 14,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-7680121"
+    },
+    {
+      "id": 3,
+      "text": "> 全程只用自然语言，不手写一行代码。开始计时。",
+      "summary": "自然语言搭网站",
+      "keywords": [
+        "自然语言",
+        "代码无需"
+      ],
+      "query": "natural language,no coding",
+      "shot": "近景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-8266177",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8266177",
+          "author": "ArtHouse Studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/8266177/pexels-photo-8266177.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8266177/8266177-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/man-encoding-on-his-laptop-8266177/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 17,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8720756",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8720756",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/8720756/pexels-photo-8720756.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8720756/8720756-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hacker-entering-codes-to-a-computer-laptop-8720756/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 22,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-5925283",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 5925283",
+          "author": "Sora Shimazaki",
+          "thumbnailUrl": "https://images.pexels.com/videos/5925283/pexels-photo-5925283.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/5925283/5925283-hd_1080_1920_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/person-encoding-on-a-laptop-5925283/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-8266177"
+    },
+    {
+      "id": 4,
+      "text": "```10分钟",
+      "summary": "10分钟",
+      "keywords": [
+        "时间限制",
+        "10分钟"
+      ],
+      "query": "10 minute,time limit",
+      "shot": "全景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-7034335",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7034335",
+          "author": "Tima Miroshnichenko",
+          "thumbnailUrl": "https://images.pexels.com/videos/7034335/pexels-photo-7034335.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7034335/7034335-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/close-up-of-clock-hands-7034335/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8321893",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8321893",
+          "author": "Tima Miroshnichenko",
+          "thumbnailUrl": "https://images.pexels.com/videos/8321893/pexels-photo-8321893.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8321893/8321893-hd_1080_2048_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-clock-on-a-curtain-8321893/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 29,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-11267667",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 11267667",
+          "author": "Anton Kudryashov",
+          "thumbnailUrl": "https://images.pexels.com/videos/11267667/pexels-photo-11267667.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/11267667/11267667-hd_720_1280_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/close-up-on-clock-hands-moving-11267667/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 4,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-7034335"
+    },
+    {
+      "id": 5,
+      "text": "> 10 分钟，从零搭一个真实可访问的网站。",
+      "summary": "真实可访问的网站",
+      "keywords": [
+        "可访问网站",
+        "真实网站"
+      ],
+      "query": "accessible website,real website",
+      "shot": "中景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-5082599",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 5082599",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/5082599/pexels-photo-5082599.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/5082599/5082599-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-person-holding-an-iphone-on-a-computer-screen-5082599/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 67,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-7191512",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7191512",
+          "author": "Pavel Danilyuk",
+          "thumbnailUrl": "https://images.pexels.com/videos/7191512/adult-asian-bed-business-7191512.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7191512/7191512-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/woman-shopping-online-7191512/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 9,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8132006",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8132006",
+          "author": "Ivan S",
+          "thumbnailUrl": "https://images.pexels.com/videos/8132006/achievement-adult-business-casual-8132006.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8132006/8132006-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-man-sitting-on-wheelchair-while-using-his-laptop-8132006/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 18,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-5082599"
+    },
+    {
+      "id": 6,
+      "text": "从0搭一个网站不需要会代码",
+      "summary": "从零搭一个网站",
+      "keywords": [
+        "网站搭建",
+        "从零开始"
+      ],
+      "query": "website building,from scratch",
+      "shot": "中景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-7680121",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7680121",
+          "author": "MART  PRODUCTION",
+          "thumbnailUrl": "https://images.pexels.com/videos/7680121/pexels-photo-7680121.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7680121/7680121-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-person-using-laptop-7680121/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 42,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-12893579",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 12893579",
+          "author": "Mizuno K",
+          "thumbnailUrl": "https://images.pexels.com/videos/12893579/pexels-photo-12893579.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/12893579/12893579-hd_720_1280_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hands-typing-on-laptop-keyboard-12893579/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-17683439",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 17683439",
+          "author": "Ahmed ؜",
+          "thumbnailUrl": "https://images.pexels.com/videos/17683439/pexels-photo-17683439.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/17683439/17683439-hd_720_1280_60fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-woman-sitting-at-a-table-with-a-laptop-17683439/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 14,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-7680121"
+    },
+    {
+      "id": 7,
+      "text": "> 全程只用自然语言，不手写一行代码。开始计时。",
+      "summary": "自然语言搭网站",
+      "keywords": [
+        "自然语言",
+        "代码无需"
+      ],
+      "query": "natural language,no coding",
+      "shot": "近景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-8266177",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8266177",
+          "author": "ArtHouse Studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/8266177/pexels-photo-8266177.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8266177/8266177-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/man-encoding-on-his-laptop-8266177/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 17,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8720756",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8720756",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/8720756/pexels-photo-8720756.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8720756/8720756-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hacker-entering-codes-to-a-computer-laptop-8720756/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 22,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-5925283",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 5925283",
+          "author": "Sora Shimazaki",
+          "thumbnailUrl": "https://images.pexels.com/videos/5925283/pexels-photo-5925283.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/5925283/5925283-hd_1080_1920_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/person-encoding-on-a-laptop-5925283/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-8266177"
+    },
+    {
+      "id": 8,
+      "text": "从0搭一个网站不需要会代码",
+      "summary": "从零搭一个网站",
+      "keywords": [
+        "网站搭建",
+        "从零开始"
+      ],
+      "query": "website building,from scratch",
+      "shot": "中景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-7680121",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7680121",
+          "author": "MART  PRODUCTION",
+          "thumbnailUrl": "https://images.pexels.com/videos/7680121/pexels-photo-7680121.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7680121/7680121-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-person-using-laptop-7680121/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 42,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-12893579",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 12893579",
+          "author": "Mizuno K",
+          "thumbnailUrl": "https://images.pexels.com/videos/12893579/pexels-photo-12893579.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/12893579/12893579-hd_720_1280_24fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/hands-typing-on-laptop-keyboard-12893579/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-17683439",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 17683439",
+          "author": "Ahmed ؜",
+          "thumbnailUrl": "https://images.pexels.com/videos/17683439/pexels-photo-17683439.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/17683439/17683439-hd_720_1280_60fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-woman-sitting-at-a-table-with-a-laptop-17683439/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 14,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-7680121"
+    },
+    {
+      "id": 9,
+      "text": "> 10 分钟，从零搭一个真实可访问的网站!",
+      "summary": "真实可访问的网站",
+      "keywords": [
+        "可访问网站",
+        "真实网站"
+      ],
+      "query": "accessible website,real website",
+      "shot": "全景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-5082599",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 5082599",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/5082599/pexels-photo-5082599.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/5082599/5082599-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-person-holding-an-iphone-on-a-computer-screen-5082599/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 67,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-7191512",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 7191512",
+          "author": "Pavel Danilyuk",
+          "thumbnailUrl": "https://images.pexels.com/videos/7191512/adult-asian-bed-business-7191512.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/7191512/7191512-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/woman-shopping-online-7191512/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 9,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8132006",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8132006",
+          "author": "Ivan S",
+          "thumbnailUrl": "https://images.pexels.com/videos/8132006/achievement-adult-business-casual-8132006.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8132006/8132006-hd_720_1280_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-man-sitting-on-wheelchair-while-using-his-laptop-8132006/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 18,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-5082599"
+    }
+  ],
+  "stats": {
+    "sceneCount": 9,
+    "characterCount": 1093,
+    "assetCount": 27
+  },
+  "notes": [
+    "分镜结果由 Cloudflare Workers AI 生成，并保留规则模式回退。",
+    "真实素材检索需要在 Cloudflare Worker 中配置素材站 API 密钥。",
+    "ZIP 会包含分镜、素材清单和可下载的素材文件。"
+  ]
+}

@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "api:dev": "wrangler dev --remote --port 8787",
     "wrangler:check": "wrangler check",
     "deploy": "npm run build && wrangler deploy",
-    "cf:types": "wrangler types"
+    "cf:types": "wrangler types",
+    "materials": "node tools/material-pack.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.1.2",

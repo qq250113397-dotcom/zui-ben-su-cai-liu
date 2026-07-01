@@ -21,6 +21,24 @@ npm install
 npm run dev
 ```
 
+如果要给 Codex 或 Claude Code 直接调用，使用这个命令：
+
+```bash
+npm run materials -- --script-file ./script.txt --out ./out/storyboard.json --markdown-out ./out/storyboard.md
+```
+
+默认会调用线上服务；如果你想连本地 API 服务，先开 `npm run api:dev`，再加：
+
+```bash
+npm run materials -- --base-url http://127.0.0.1:8787 --script-file ./script.txt
+```
+
+如果要让本地 API 真正可调用，先起 worker 代理服务：
+
+```bash
+npm run api:dev
+```
+
 ## 部署
 
 ```bash
