@@ -1,0 +1,547 @@
+{
+  "mode": "live",
+  "aiMode": "workers-ai",
+  "providerStatus": [
+    "Cloudflare Workers AI 已接入",
+    "Pexels 已接入"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "text": "高考完别躺平\n暑假学这个更值Claude Code",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "Claude Code",
+        "AI"
+      ],
+      "query": "高考,AI,学习",
+      "shot": "封面",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-38198127",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 38198127",
+          "author": "JUN WANG",
+          "thumbnailUrl": "https://images.pexels.com/videos/38198127/pexels-photo-38198127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/38198127/16216072_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/street-robot-dance-performance-outside-huawei-store-38198127/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 6,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-6538600",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 6538600",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/6538600/pexels-photo-6538600.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/6538600/6538600-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/elegant-woman-pointing-away-6538600/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 44,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-8328103",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 8328103",
+          "author": "Pavel Danilyuk",
+          "thumbnailUrl": "https://images.pexels.com/videos/8328103/adult-board-game-challenge-chess-8328103.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/8328103/8328103-hd_1080_1920_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-robot-playing-chess-8328103/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 14,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-38198127"
+    },
+    {
+      "id": 2,
+      "text": "> 这个暑假，最值得学的可能不是刷题，而是 AI",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "AI",
+        "学习"
+      ],
+      "query": "AI,学习,高考",
+      "shot": "开场钩子",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-38198127",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 38198127",
+          "author": "JUN WANG",
+          "thumbnailUrl": "https://images.pexels.com/videos/38198127/pexels-photo-38198127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/38198127/16216072_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/street-robot-dance-performance-outside-huawei-store-38198127/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 6,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-36875419",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 36875419",
+          "author": "Jose Cruz",
+          "thumbnailUrl": "https://images.pexels.com/videos/36875419/pexels-photo-36875419.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/36875419/15621843_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dancing-humanoid-robots-showcase-technology-36875419/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 43,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-34865843",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 34865843",
+          "author": "Nicola Narracci",
+          "thumbnailUrl": "https://images.pexels.com/videos/34865843/pexels-photo-34865843.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/34865843/14775610_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dynamic-blue-dna-helix-animation-in-motion-34865843/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-38198127"
+    },
+    {
+      "id": 3,
+      "text": "> 高考刚结束，先别急着躺平",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "躺平"
+      ],
+      "query": "高考,躺平,暑假",
+      "shot": "背景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-37120408",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 37120408",
+          "author": "Cheng Shi Song",
+          "thumbnailUrl": "https://images.pexels.com/videos/37120408/china-chinese-family-holiday-37120408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/37120408/15725529_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/shell-picking-at-shijiu-lake-sunset-37120408/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-26200888",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 26200888",
+          "author": "Quý Nguyễn",
+          "thumbnailUrl": "https://images.pexels.com/videos/26200888/pexels-photo-26200888.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/26200888/11938124_360_640_50fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-girl-in-a-white-shirt-and-bow-tie-is-standing-in-front-of-other-people-26200888/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-6538840",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 6538840",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/6538840/pexels-photo-6538840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/6538840/6538840-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/women-working-6538840/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 41,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-37120408"
+    },
+    {
+      "id": 4,
+      "text": "> 这个暑假，最值得学的可能不是刷题，而是 AI",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "AI",
+        "学习"
+      ],
+      "query": "AI,学习,高考",
+      "shot": "主持",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-38198127",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 38198127",
+          "author": "JUN WANG",
+          "thumbnailUrl": "https://images.pexels.com/videos/38198127/pexels-photo-38198127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/38198127/16216072_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/street-robot-dance-performance-outside-huawei-store-38198127/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 6,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-36875419",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 36875419",
+          "author": "Jose Cruz",
+          "thumbnailUrl": "https://images.pexels.com/videos/36875419/pexels-photo-36875419.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/36875419/15621843_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dancing-humanoid-robots-showcase-technology-36875419/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 43,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-34865843",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 34865843",
+          "author": "Nicola Narracci",
+          "thumbnailUrl": "https://images.pexels.com/videos/34865843/pexels-photo-34865843.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/34865843/14775610_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dynamic-blue-dna-helix-animation-in-motion-34865843/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-38198127"
+    },
+    {
+      "id": 5,
+      "text": "> 高考刚结束，先别急着躺平",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "躺平"
+      ],
+      "query": "高考,躺平,暑假",
+      "shot": "背景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-37120408",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 37120408",
+          "author": "Cheng Shi Song",
+          "thumbnailUrl": "https://images.pexels.com/videos/37120408/china-chinese-family-holiday-37120408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/37120408/15725529_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/shell-picking-at-shijiu-lake-sunset-37120408/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-26200888",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 26200888",
+          "author": "Quý Nguyễn",
+          "thumbnailUrl": "https://images.pexels.com/videos/26200888/pexels-photo-26200888.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/26200888/11938124_360_640_50fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-girl-in-a-white-shirt-and-bow-tie-is-standing-in-front-of-other-people-26200888/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-6538840",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 6538840",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/6538840/pexels-photo-6538840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/6538840/6538840-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/women-working-6538840/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 41,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-37120408"
+    },
+    {
+      "id": 6,
+      "text": "> 这个暑假，最值得学的可能不是刷题，而是 AI",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "AI",
+        "学习"
+      ],
+      "query": "AI,学习,高考",
+      "shot": "主持",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-38198127",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 38198127",
+          "author": "JUN WANG",
+          "thumbnailUrl": "https://images.pexels.com/videos/38198127/pexels-photo-38198127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/38198127/16216072_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/street-robot-dance-performance-outside-huawei-store-38198127/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 6,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-36875419",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 36875419",
+          "author": "Jose Cruz",
+          "thumbnailUrl": "https://images.pexels.com/videos/36875419/pexels-photo-36875419.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/36875419/15621843_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dancing-humanoid-robots-showcase-technology-36875419/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 43,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-34865843",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 34865843",
+          "author": "Nicola Narracci",
+          "thumbnailUrl": "https://images.pexels.com/videos/34865843/pexels-photo-34865843.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/34865843/14775610_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dynamic-blue-dna-helix-animation-in-motion-34865843/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-38198127"
+    },
+    {
+      "id": 7,
+      "text": "> 高考刚结束，先别急着躺平",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "躺平"
+      ],
+      "query": "高考,躺平,暑假",
+      "shot": "背景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-37120408",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 37120408",
+          "author": "Cheng Shi Song",
+          "thumbnailUrl": "https://images.pexels.com/videos/37120408/china-chinese-family-holiday-37120408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/37120408/15725529_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/shell-picking-at-shijiu-lake-sunset-37120408/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-26200888",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 26200888",
+          "author": "Quý Nguyễn",
+          "thumbnailUrl": "https://images.pexels.com/videos/26200888/pexels-photo-26200888.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/26200888/11938124_360_640_50fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-girl-in-a-white-shirt-and-bow-tie-is-standing-in-front-of-other-people-26200888/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-6538840",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 6538840",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/6538840/pexels-photo-6538840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/6538840/6538840-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/women-working-6538840/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 41,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-37120408"
+    },
+    {
+      "id": 8,
+      "text": "> 这个暑假，最值得学的可能不是刷题，而是 AI",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "AI",
+        "学习"
+      ],
+      "query": "AI,学习,高考",
+      "shot": "主持",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-38198127",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 38198127",
+          "author": "JUN WANG",
+          "thumbnailUrl": "https://images.pexels.com/videos/38198127/pexels-photo-38198127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/38198127/16216072_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/street-robot-dance-performance-outside-huawei-store-38198127/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 6,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-36875419",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 36875419",
+          "author": "Jose Cruz",
+          "thumbnailUrl": "https://images.pexels.com/videos/36875419/pexels-photo-36875419.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/36875419/15621843_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dancing-humanoid-robots-showcase-technology-36875419/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 43,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-34865843",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 34865843",
+          "author": "Nicola Narracci",
+          "thumbnailUrl": "https://images.pexels.com/videos/34865843/pexels-photo-34865843.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/34865843/14775610_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/dynamic-blue-dna-helix-animation-in-motion-34865843/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-38198127"
+    },
+    {
+      "id": 9,
+      "text": "> 高考刚结束，先别急着躺平",
+      "summary": "高考后别躺平",
+      "keywords": [
+        "高考",
+        "暑假",
+        "躺平"
+      ],
+      "query": "高考,躺平,暑假",
+      "shot": "背景",
+      "suggestedDuration": "4-7 秒",
+      "assets": [
+        {
+          "id": "pexels-video-37120408",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 37120408",
+          "author": "Cheng Shi Song",
+          "thumbnailUrl": "https://images.pexels.com/videos/37120408/china-chinese-family-holiday-37120408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/37120408/15725529_360_640_30fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/shell-picking-at-shijiu-lake-sunset-37120408/",
+          "width": 2160,
+          "height": 3840,
+          "duration": 10,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-26200888",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 26200888",
+          "author": "Quý Nguyễn",
+          "thumbnailUrl": "https://images.pexels.com/videos/26200888/pexels-photo-26200888.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/26200888/11938124_360_640_50fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/a-girl-in-a-white-shirt-and-bow-tie-is-standing-in-front-of-other-people-26200888/",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15,
+          "license": "Pexels License"
+        },
+        {
+          "id": "pexels-video-6538840",
+          "source": "pexels",
+          "type": "video",
+          "title": "Pexels 视频 6538840",
+          "author": "cottonbro studio",
+          "thumbnailUrl": "https://images.pexels.com/videos/6538840/pexels-photo-6538840.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "downloadUrl": "https://videos.pexels.com/video-files/6538840/6538840-hd_720_1366_25fps.mp4",
+          "sourceUrl": "https://www.pexels.com/video/women-working-6538840/",
+          "width": 2160,
+          "height": 4096,
+          "duration": 41,
+          "license": "Pexels License"
+        }
+      ],
+      "selectedAssetId": "pexels-video-37120408"
+    }
+  ],
+  "stats": {
+    "sceneCount": 9,
+    "characterCount": 1504,
+    "assetCount": 27
+  },
+  "notes": [
+    "分镜结果由 Cloudflare Workers AI 生成，并保留规则模式回退。",
+    "真实素材检索需要在 Cloudflare Worker 中配置素材站 API 密钥。",
+    "ZIP 会包含分镜、素材清单和可下载的素材文件。"
+  ]
+}
